@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.delgraphyha/deliov",
+  "title": "DELIOV",
+  "description": "Remote MCP server for DELIOV (AI creator and growth platform): read-only system and workspace status, active features, network connection state, and calendar drafts. OAuth 2.1 with PKCE and dynamic client registration. No YouTube data is exposed.",
+  "version": "1.0.0",
+  "websiteUrl": "https://creator.delgraphyha.com",
+  "remotes": [ { "type": "streamable-http", "url": "https://creator.delgraphyha.com/mcp" } ]
+}
