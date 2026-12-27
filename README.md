@@ -1,4 +1,6 @@
 # DELIOV public information (docs only)
+
+[![mcptry](https://mcptry.com/badge/io.github.Delgraphyha/deliov)](https://mcptry.com/servers/io.github.Delgraphyha/deliov)
 DELIOV is an AI creator and growth platform for creators (YouTube, Instagram, Facebook and more).
 This repository contains documentation only. No source code, no secrets.
 
