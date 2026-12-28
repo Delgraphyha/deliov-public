@@ -10,3 +10,11 @@ This repository contains documentation only. No source code, no secrets.
 * Not exposed: any YouTube channel data or derived metrics; no publishing or social actions.
 * Privacy: https://creator.delgraphyha.com/privacy . Support: support@delgraphyha.com
 * Limitations: preview; access needs a DELIOV account; read-mostly; no write to social networks.
+
+## European AI Initiative — DELIOV & TOZI
+
+DELIOV is being developed as an AI-assisted creator and growth platform: social-media insights, content planning and creative workflows. Public sales are not yet open; features and integrations are at different stages of validation. The scope of the public MCP interface is limited to the documentation above.
+
+TOZI is a separate, long-term AI research and development project: a modular assistant with independent knowledge, controlled memory, interchangeable models and a roadmap toward controlled coding and debugging tools. It is not a fully independent foundation model today. The long-term ambition is to operate computing infrastructure under our own control in Germany, supplemented by solar energy; this infrastructure has not yet been built.
+
+We welcome product feedback, sharing, technical collaboration and expressions of interest in future voluntary financial support. No payments are currently being accepted through this initiative, and no equity, returns or repayment are promised. Official updates and the five-language funding status are available at [Delgraphyha — European AI Initiative](https://delgraphyha.com/#initiative). For contact, use the official site.
